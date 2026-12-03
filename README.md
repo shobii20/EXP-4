@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:Shobashree P B** | | **Reg. No.:26018877** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Department:CSE** | 
 
 ---
 
